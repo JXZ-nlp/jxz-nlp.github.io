@@ -13,9 +13,9 @@ title                    : "Qizhi Wan | Academic Homepage"
 title_separator          : "-"
 name                     : &name "Qizhi Wan"
 description              : &description "Homepage of Qizhi Wan"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://JXZ-nlp.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+url                      : https://jxz-nlp.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+baseurl                  : "/wan" # the subpath of your site, e.g. "/blog"
 repository               : "JXZ-nlp/wan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
