@@ -40,3 +40,8 @@ redirect_from:
 **江小智nlp**
 
 聚焦自然语言处理与人工智能领域，分享前沿论文、科研进展、学术观点及科研经验。
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+  <img src="{{ '/images/江小智NLP徽标.png' | relative_url }}" alt="江小智nlp公众号图标" width="150">
+  <img src="{{ '/images/wechat-qrcode.jpg' | relative_url }}" alt="江小智nlp公众号二维码" width="150">
+</div>
