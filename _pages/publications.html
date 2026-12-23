@@ -5,32 +5,59 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>以下论文按正式发表年份倒序排列；<strong>加粗姓名</strong>为本人，* 保留原简介中的作者标识。期刊及会议等级依据个人简介整理。</p>
 
-{% include base_path %}
+<h2>2026年</h2>
+<ol reversed start="31">
+  <li style="margin-bottom: 0.9em;">张丽园, 刘德喜, 彭文忠, <strong>万齐智</strong>, 陈启, 方玉明. <strong>面向心理健康的生成式自动问答研究综述</strong>. 自动化学报, 2026. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;"><strong>万齐智</strong>, 陈宇欣, 胡蓉, 帅宇鑫, 赵思成, 刘德喜, 刘喜平, 万常选. <strong>基于多结构重构与剪枝图的复杂句情感分析</strong>. 软件学报, 2026. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Liyuan Zhang, Dexi Liu, Zifang Liang, <strong>Qizhi Wan</strong>, Zheng Zhang, Wenzhong Peng, Rong Hu, Xiping Liu. <strong>Suicide Risk Assessment via Emotion-Time Perception for Social Network Users</strong>. ACM Transactions on Asian and Low-Resource Language Information Processing, 2026, 25(8), 65:1-22. (CCF推荐国际C类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Xi Li, Xiping Liu, Qing Shu, Zhao Tan, Changxuan Wan, Dexi Liu, <strong>Qizhi Wan</strong>. <strong>Automatic contrastive chain-of-thought prompting: Learning from reasoning errors of large language models</strong>. Expert Systems with Applications, 2026, 306: 130919. (CCF推荐国际C类期刊, 中科院一区)</li>
+  <li style="margin-bottom: 0.9em;">Zhao Tan, Xiping Liu, Qing Shu, <strong>Qizhi Wan</strong>, Dexi Liu, Changxuan Wan. <strong>Level-wise Exploration with Adaptive Fine-graining for Text-to-SQL Skeleton Prediction</strong>. In Proceedings of 2026 IEEE 42nd International Conference on Data Engineering (ICDE), 2026: 2420-2433. (CCF推荐国际A类会议)</li>
+  <li style="margin-bottom: 0.9em;">Rong Hu, Changxuan Wan*, <strong>Qizhi Wan</strong>*, Keli Xiao, Yuxin Shuai, Xiping Liu, and Dexi Liu. <strong>Role-Pair Event Tracing Graph for Joint Document-Level Event Extraction</strong>. IEEE Transactions on Audio, Speech and Language Processing (TASLP), 2026, 43: 1659-1673. (CAAI推荐的国际A类期刊)</li>
+  <li style="margin-bottom: 0.9em;">谭钊, 刘喜平, 舒晴, <strong>万齐智</strong>, 刘德喜, 万常选, 廖国琼. <strong>Hint-SQL: 基于自动线索生成的Text-to-SQL提示方法</strong>. 计算机学报, 2026, 49(03): 700-720.</li>
+</ol>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>2025年</h2>
+<ol reversed start="24">
+  <li style="margin-bottom: 0.9em;">刘德喜, 张子靖, 邹志峰, <strong>万齐智</strong>, 刘喜平, 廖国琼, 朱廷劭. <strong>面向心理健康检测的心理支持异质图模型</strong>. 计算机研究与发展, 2025, 62(12): 3013-3027. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">陈启, 刘德喜, 张丽园, <strong>万齐智</strong>, 刘喜平, 赵芸. <strong>人工经验+LLMs智能: 基于支持策略规划的心理健康支持生成框架</strong>. 中文信息学报, 2025, 39(1): 153-166. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">赵凤园, 刘德喜, <strong>万齐智</strong>, 刘喜平, 廖国琼, 万常选. <strong>基于知识迁移的情感—原因对抽取</strong>. 中文信息学报, 2025, 39(1): 121-132. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Guanghui Wang, Dexi Liu, Jianyun Nie, <strong>Qizhi Wan</strong>, Rong Hu, Xiping Liu, Wanlong Liu, and Jiaming Liu. <strong>DEGAP: Dual Event-Guided Adaptive Prefixes for Templated-Based Event Argument Extraction with Slot Querying</strong>. In Proceedings of the 31st International Conference on Computational Linguistics (COLING), 2025, Abu Dhabi, UAE, January 19–24, 7598-7613. (CCF推荐国际B类会议)</li>
+  <li style="margin-bottom: 0.9em;">胡蓉, 万常选, <strong>万齐智</strong>, 刘德喜, 刘喜平. <strong>基于深度学习的篇章级事件抽取综述</strong>. 计算机学报, 2025, 48(2): 381-406. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Tao Liu, Changxuan Wan, Rong Hu, Keli Xiao, and Yuxin Shuai. <strong>Event Pattern-Instance Graph: A Multi-Round Role Representation Learning Strategy for Document-Level Event Argument Extraction</strong>. Findings of the Association for Computational Linguistics: ACL 2025, Vienna, Austria, July 27-August 1, 2025, 1865-1877</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu, Guoqiong Liao, Xiping Liu, and Yuxin Shuai. <strong>A Multifocal Graph-based Neural Network Scheme for Topic Event Extraction</strong>. ACM Transactions on Information Systems (TOIS), 2025, 43(1): 1-36. (CCF推荐国际A类期刊，学校认定A类期刊)</li>
+</ol>
 
+<h2>2024年</h2>
+<ol reversed start="17">
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Hui Xiong, Dexi Liu, Xiping Liu, Rong Hu. <strong>Token-Event-Role Structure-based Multi-Channel Document-Level Event Extraction</strong>. ACM Transactions on Information Systems (TOIS), 2024, 42(4): 1-27. (CCF推荐国际A类期刊)</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Kun Lu, Chenliang Li, Xiping Liu, Dexi Liu. <strong>Dependency Structure-Enhanced Graph Attention Networks for Event Detection</strong>. In Proceedings of the 38th Annual AAAI Conference on Artificial Intelligence (AAAI), Vancouver, Canada, February 20-27, 2024, 19098-19106. (CCF推荐国际A类会议)</li>
+  <li style="margin-bottom: 0.9em;"><strong>万齐智</strong>, 万常选, 胡蓉, 刘德喜, 刘喜平, 廖国琼. <strong>面向研究问题的深度学习事件抽取综述</strong>. 自动化学报, 2024, 50(11): 2079-2101. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Yitao Zhang, Changxuan Wan, Keli Xiao, <strong>Qizhi Wan</strong>, Dexi Liu, Xiping Liu. <strong>rHDP: An Aspect Sharing-Enhanced Hierarchical Topic Model for Multi-Domain Corpus</strong>. ACM Transactions on Information Systems (TOIS), 2024, 42(3): 71: 1-30. (CCF推荐国际A类期刊)</li>
+  <li style="margin-bottom: 0.9em;">彭文忠, 夏家莉, <strong>万齐智</strong>, 刘德喜, 万本庭, 曹重华, 夏池玉. <strong>基于完形填空的方面级情感四元组预测</strong>. 计算机学报, 2024, 47(8): 1744-1768. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Rong Hu, Dexi Liu, Wenwu Xu, Kang Xu, Meihua Zou, Tao Liu, Jie Yang, Zhenwei Xiong. <strong>OEE-CFC: A Dataset for Open Event Extraction from Chinese Financial Commentary</strong>. Findings of the Association for Computational Linguistics: EMNLP 2024, Miami, Florida, November 12-16, 4446-4459.</li>
+  <li style="margin-bottom: 0.9em;">Zhao Tan, Xiping Liu, Qing Shu, Xi Li, Changxuan Wan, Dexi Liu, <strong>Qizhi Wan</strong>, Guoqiong Liao. <strong>Enhancing Text-to-SQL Capabilities of Large Language Models through Tailored Promptings</strong>. In Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING), Torino, Italy, May 20-25, 2024, 6091-6109. (CCF推荐国际B类会议)</li>
+  <li style="margin-bottom: 0.9em;">万常选, 张奕韬, 刘德喜, 刘喜平, 廖国琼, <strong>万齐智</strong>. <strong>主题方面共享的领域主题层次模型</strong>. 软件学报, 2024, 35(4): 1-29. (CCF推荐国内T1类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Guanghui Wan, Dexi Liu, <strong>Qizhi Wan</strong>, Rong Hu, Xiping Liu, Changxuan Wan, Jiaming Liu. <strong>Document-Level Event Argument Extraction with Constrained Pooling and Relevance Evaluation</strong>. In Proceedings of the 2024 International Joint Conference on Neural Networks (IJCNN), Yokohama, Japan, 30 June - 5 July 2024, 1-9. (CCF推荐国际C类会议)</li>
+</ol>
 
+<h2>2023年</h2>
+<ol reversed start="8">
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Dexi Liu, Chenliang Li, Bolong Zheng, Xiping Liu, Rong Hu. <strong>Joint Document-Level Event Extraction via Token-Token Bidirectional Event Completed Graph</strong>. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL), Toronto, Cabada, July 9-14, 2023, 10481-10492. (CCF推荐国际A类会议)</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu. <strong>A Multi-Channel Hierarchical Graph Attention for Open Event Extraction</strong>. ACM Transactions on Information Systems (TOIS), 2023, 41(1): 1-27. (CCF推荐国际A类期刊)</li>
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Rong Hu, Dexi Liu, Xiping Liu. <strong>CFERE: Multi-type Chinese financial event relation extraction</strong>. Information Sciences, 2023, 630: 119-134. (CCF推荐国际B类期刊)</li>
+  <li style="margin-bottom: 0.9em;">Zifang Liang, Dexi Liu, <strong>Qizhi Wan</strong>, Xiping Liu, Guoqiong Liao, Changxuan Wan. <strong>An Emotion Aware Dual-Context Model for Suicude Risk Assessment on Social Media</strong>. In Proceedings of the 11th Chinese National Conference on Social Media Processing (SMP), 2023: 48-62</li>
+  <li style="margin-bottom: 0.9em;">Jingan Liu, Dexi Liu, <strong>Qizhi Wan</strong>, Xiping Liu, Shumei Liao, Changxuan Wan. <strong>基于负监督的自杀风险等级识别</strong>. 第十一届全国社会媒体处理大会(SMP), 2023</li>
+</ol>
 
+<h2>2022年</h2>
+<ol reversed start="3">
+  <li style="margin-bottom: 0.9em;"><strong>Qizhi Wan</strong>, Changxuan Wan, Keli Xiao, Dexi Liu, Qing Liu, Jiangling Deng, Wenkang Luo, Rong Hu. <strong>Construction of a Chinese Corpus for Multi-Type Economic Event Relation</strong>. ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 2022, 21(6): 1-20. (CCF推荐国际C类期刊)</li>
+  <li style="margin-bottom: 0.9em;">赵凤园, 刘德喜, <strong>万齐智</strong>, 万常选, 刘喜平, 廖国琼. <strong>基于知识迁移的情感-原因对抽取</strong>. 中国计算语言学大会(CCL), 2022: 497-509</li>
+</ol>
+
+<h2>2021年</h2>
+<ol reversed start="1">
+  <li style="margin-bottom: 0.9em;"><strong>万齐智</strong>, 万常选, 胡蓉, 刘德喜. <strong>基于句法语义依存分析的中文金融事件抽取</strong>. 计算机学报, 2021, 44(3): 508-530. (CCF推荐国内T1类期刊)</li>
+</ol>
