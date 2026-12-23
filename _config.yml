@@ -26,10 +26,10 @@ author:
   avatar           : "profile.jpg"
   name             : "万齐智"
   pronouns         : # example: "she/her"  
-  bio              : "工学博士，副教授，硕士生导师"
+  bio              : "博士，副教授，硕士生导师"
   location         : "中国·江西·南昌"
-  employer         : "江西财经大学|计算机与人工智能学院"
-  uri              : "http://cta.jxufe.edu.cn/home/teacherInfo/detail?fid=109051&uid=289340880"
+  employer         : "江西财经大学"
+  uri              : 
   email            : "wanqizhi1006@163.com" 
 
   # Academic websites
