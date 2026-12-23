@@ -1,18 +1,19 @@
+
 - title: "在读博士研究生"
   members: []
 
 - title: "在读硕士研究生"
-  members: []
+  members:
+    - name: "陈宇欣"
+      grade: "2024级硕士研究生"
+      photo: "/images/team-student01.jpg"
+      research: "自然语言处理、事件论元抽取"
+      achievements: "软件学报"
+      destination: ""
+      homepage: ""
 
 - title: "本科生科研团队"
-  members: 
-    - name: "陈宇欣"
-          grade: "2024级硕士研究生"
-          photo: "/images/team-student01.jpg"
-          research: "自然语言处理、事件论元抽取"
-          achievements: "软件学报"
-          destination: ""
-          homepage: ""
+  members: []
 
 - title: "毕业学生"
   members:
