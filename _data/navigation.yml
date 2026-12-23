@@ -7,24 +7,28 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
+
 main:
-  - title: "Publications"
+  - title: "首页"
+    url: /
+
+  - title: "学术论文"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
+  - title: "科研项目"
+    url: /projects/
 
-  - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
+  - title: "成员风采"
+    url: /team/
+
+  - title: "教学工作"
+    url: /teaching/
+
+  - title: "学生指导"
+    url: /instructions/
+
+  - title: "荣誉奖励"
+    url: /awards/
+
+  - title: "招生信息"
+    url: /recruitment/
