@@ -1,39 +1,56 @@
 ---
-permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+layout: single
+title: "研究团队"
+permalink: /team/
+author_profile: true
 ---
 
-{% include base_path %}
-{% include toc %}
+## 团队简介
 
-## Privacy Policy
+课题组主要围绕自然语言处理、事件抽取、情感分析、多模态数据分析、大语言模型及财经文本智能分析等方向开展研究，注重基础理论、算法模型和实际应用相结合。
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+## 学生科研与学业成果
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+- 刘涛（2023级硕士研究生），获国家奖学金，在 Findings of ACL 2025 发表学术论文1篇。
 
-### Log Files
+## 学科竞赛
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+### 研究生
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+| 年份 | 学生 | 竞赛 | 奖项 |
+| --- | --- | --- | --- |
+| 2025 | 熊振威、陈宇欣、刘涛 | 华为杯中国研究生数学建模竞赛 | 国家三等奖 |
+| 2025 | 万伟、温志伟、刘也驰 | 华为杯中国研究生数学建模竞赛 | 国家三等奖 |
+| 2025 | 陈玉星、刘超、黄毅斌 | 江西省研究生数学建模竞赛 | 省一等奖 |
 
-All of this information is not linked to anything that is personally identifiable.
+### 本科生
 
-### Cookies and Web Beacons
+| 年份 | 学生 | 竞赛 | 奖项 |
+| --- | --- | --- | --- |
+| 2026 | 胡强 | 第十七届蓝桥杯 C/C++程序设计全国总决赛 | 三等奖 |
+| 2026 | 胡强 | 第十七届蓝桥杯 C/C++程序设计江西赛区 | 一等奖 |
+| 2026 | 潘荣轩 | 第十七届蓝桥杯 C/C++程序设计江西赛区 | 二等奖 |
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
+## 学生科研项目
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+### 博士研究生科研项目
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+- 帅宇鑫，篇章级复杂事件论元抽取，江西省研究生创新专项资金项目（2025）。
 
-#### Google Analytics
+### 硕士研究生科研项目
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+- 陈宇欣，基于多结构重构和剪枝图的复杂句多方面情感分析，第二十届学生科研课题（2025），优秀结题。
+- 万伟，基于三折多焦点异构图的对话情感四元组分析，第二十届学生科研课题（2025），合格结题。
+
+### 本科生创新创业训练项目
+
+- 涂紫妍，基于预热插值融合与双偏置增强的事件论元抽取，大学生创新创业计划校级一般项目（2026）。
+- 陈欣雨，基于双向预测迭代和角色更新的篇章级事件论元抽取，大学生创新创业计划校级重点项目（2025），合格结题。
+
+## 毕业学生
+
+- 2025届：刘涛、熊振威。
+
+## 团队培养方式
+
+通过定期课题组会、论文研读、科研进展交流和个性化指导，帮助学生提升学术素养、研究能力与创新能力。
