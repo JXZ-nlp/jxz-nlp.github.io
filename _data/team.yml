@@ -29,8 +29,8 @@
     - name: "陈玉星"
       grade: "2024级硕士研究生"
       photo: "/images/陈玉星.jpg"
-      research: "方面级情感分析四元组预测"
-      achievements: "2025江西省数学建模省一等奖 2025亚太杯数学建模国二等奖 2025电工杯数学建模国二等奖"
+      research: "方面级情感四元组预测"
+      achievements: "2025省数学建模省一等奖，2025亚太杯数学建模国二等奖，2025电工杯数学建模国二等奖"
       destination: ""
       homepage: ""
 
