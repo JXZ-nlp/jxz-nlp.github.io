@@ -112,15 +112,15 @@
       grade: "2026级计算机2班本科生"
       photo: "/images/李俊林.jpg"
       research: "大模型推理可靠性"
-      achievements: 
+      achievements: ""
       destination: ""
       homepage: ""
 
     - name: "欧阳新柳"
       grade: "2025级计算机2班本科生"
-      photo: "/images/涂紫妍.jpg"
+      photo: "/images/欧阳新柳.jpg"
       research: "意图识别"
-      achievements:""
+      achievements: ""
       destination: ""
       homepage: ""
 
@@ -128,7 +128,7 @@
        grade: "2025级计算机3班本科生"
        photo: "/images/潘荣轩.jpg"
        research: "学生学习困惑诊断"
-       achievements:""
+       achievements: ""
        destination: ""
        homepage: ""
 
@@ -136,7 +136,7 @@
        grade: "2025级计算机2班本科生"
        photo: "/images/骆亭艺.jpg"
        research: "意图识别"
-       achievements:""
+       achievements: ""
        destination: ""
        homepage: ""
 
@@ -144,7 +144,7 @@
        grade: "2026级计算机拔尖班本科生"
        photo: "/images/张颖.jpg"
        research: ""
-       achievements:""
+       achievements: ""
        destination: ""
        homepage: ""
 
@@ -152,7 +152,7 @@
        grade: "2026级人工智能2班本科生"
        photo: "/images/鲁卫.jpg"
        research: "学习困惑识别"
-       achievements:""
+       achievements: ""
        destination: ""
        homepage: ""
 
@@ -160,7 +160,7 @@
        grade: "2025级计算机2班本科生"
        photo: "/images/杨瑾.jpg"
        research: "意图识别"
-       achievements:""
+       achievements: ""
        destination: ""
        homepage: ""
 
