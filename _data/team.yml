@@ -66,7 +66,7 @@
       destination: ""
       homepage: ""
 
-	- name: "元龙"
+    - name: "元龙"
       grade: "2026级硕士研究生"
       photo: "/images/元龙.jpg"
       research: "检索增强生成"
@@ -124,7 +124,7 @@
       destination: ""
       homepage: ""
 
-         - name: "潘荣轩"
+    - name: "潘荣轩"
       grade: "2025级计算机3班本科生"
       photo: "/images/潘荣轩.jpg"
       research: "学生学习困惑诊断"
