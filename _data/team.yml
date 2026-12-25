@@ -14,15 +14,15 @@
       grade: "2024级硕士研究生"
       photo: "/images/陈宇欣.png"
       research: "方面级情感分析"
-      achievements: "CCF T1 期刊《软件学报》中稿 1 篇，华为杯国三等奖"
+      achievements: "CCF T1类期刊《软件学报》1 篇；国家奖学金；华为杯国三等奖"
       destination: ""
       homepage: ""
       
     - name: "万伟"
       grade: "2024级硕士研究生"
       photo: "/images/万伟.jpg"
-      research: "对话方面级情感四元组分析"
-      achievements: "2026 ACM TOIS，华为杯国三等奖"
+      research: "方面级情感四元组分析"
+      achievements: "CCF A类期刊《TOIS》1篇；华为杯国三等奖"
       destination: ""
       homepage: ""
 
@@ -30,7 +30,7 @@
       grade: "2024级硕士研究生"
       photo: "/images/陈玉星.jpg"
       research: "方面级情感四元组预测"
-      achievements: "2025省数学建模省一等奖，2025亚太杯数学建模国二等奖，2025电工杯数学建模国二等奖"
+      achievements: "2025省数学建模省一等奖；2025亚太杯数学建模国二等奖，2025电工杯数学建模国二等奖"
       destination: ""
       homepage: ""
 
@@ -46,7 +46,7 @@
       grade: "2024级硕士研究生"
       photo: "/images/刘也驰.jpg"
       research: "对话方面级情感四元组分析"
-      achievements: "学业奖学金，华为杯国三等奖，投稿2篇论文"
+      achievements: "学业奖学金；华为杯国三等奖，投稿2篇论文"
       destination: ""
       homepage: ""
 
@@ -54,7 +54,7 @@
       grade: "2024级硕士研究生"
       photo: "/images/刘超.jpg"
       research: "文档级事件论元抽取"
-      achievements: "学业奖学金，江西省研究生数学建模一等奖"
+      achievements: "学业奖学金；省数学建模一等奖"
       destination: ""
       homepage: ""
 
@@ -62,7 +62,7 @@
       grade: "2025级硕士研究生"
       photo: "/images/李阳.jpg"
       research: "方面级情感分析"
-      achievements: "学业奖学金，华创杯省三等奖"
+      achievements: "学业奖学金；华创杯省三等奖"
       destination: ""
       homepage: ""
 
@@ -104,7 +104,7 @@
       grade: "2024级计算机拔尖班本科生"
       photo: "/images/涂紫妍.jpg"
       research: "事件论元抽取"
-      achievements: "优秀学生、优秀团学工作者"
+      achievements: "优秀学生；优秀团学工作者"
       destination: ""
       homepage: ""
 
@@ -170,7 +170,7 @@
       grade: "2025届硕士研究生"
       photo: ""
       research: "篇章级事件论元抽取"
-      achievements: "国家奖学金；Findings of ACL 2025论文1篇"
+      achievements: "国家奖学金；CCF A类会议ACL论文1篇"
       destination: "中国工商银行"
       homepage: ""
 
