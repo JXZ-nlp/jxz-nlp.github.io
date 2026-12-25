@@ -8,7 +8,6 @@ author_profile: true
 ## 学术组织任职与会员
 
 - 江西省人工智能学会副秘书长
-- IEEE会员
 - 中国计算机学会（CCF）会员
 - 中文信息学会青年工作委员会委员
 - 中国图象图形学会情感委员会委员
@@ -17,7 +16,7 @@ author_profile: true
 
 - ACM Transactions on Information Systems (TOIS)
 - IEEE Transactions on Affective Computing (TAC)
-- Information Processing & Management (IP&M)
+- Information Processing & Management (IPM)
 - Knowledge and Information Systems (KAIS)
 
 ## 国际学术会议审稿
